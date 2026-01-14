@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light normal-bg">
+
+<div class="app">
+
+  <header>
+    <h2>🌦 Weather</h2>
+    <div class="header-btns">
+      <button id="bgToggle">🎨</button>
+      <button id="modeToggle">🌙</button>
+    </div>
+  </header>
+
+  <div class="search">
+    <input id="cityInput" placeholder="Search city">
+    <button onclick="getWeather()">Search</button>
+  </div>
+
+  <button class="location-btn" onclick="getLocationWeather()">
+    📍 Current Location
+  </button>
+
+  <div class="loader" id="loader"></div>
+
+  <section class="current" id="currentWeather">
+    <img id="icon">
+    <h1 id="temp"></h1>
+    <h3 id="city"></h3>
+
+    <div class="info">
+      <p>💧 <span id="humidity"></span>%</p>
+      <p>🌬 <span id="wind"></span> km/h</p>
+      <p>🌡 <span id="feels"></span>°C</p>
+    </div>
+  </section>
+
+  <section class="forecast" id="forecast"></section>
+
+  <p class="error" id="error"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
